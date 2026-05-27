@@ -1,13 +1,11 @@
 > **Package** [`SwiftBindings.Apple.StoreKit2`](https://www.nuget.org/packages/SwiftBindings.Apple.StoreKit2) · **Version** `26.2.3`
-> _Auto-published from [`apple-frameworks/StoreKit2/STOREKIT2-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/StoreKit2/STOREKIT2-GUIDE.md). Edit the guide in the repo — changes made directly to this wiki page are overwritten on the next sync._
+> _Auto-published from [`apple-frameworks/StoreKit2/STOREKIT2-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/StoreKit2/STOREKIT2-GUIDE.md)._
 
 ---
 
 # StoreKit 2 for .NET — Usage Guide
 
 `SwiftBindings.Apple.StoreKit2` exposes Apple's [StoreKit 2](https://developer.apple.com/documentation/storekit) In-App Purchase API to C# through .NET 10's native Swift interop. The API mirrors Swift's StoreKit closely; this guide maps the Swift workflow to the generated C# surface and walks the full purchase lifecycle end to end.
-
-> **Looking for `purchase()`?** Swift's `product.purchase()` is exposed as **`product.PurchaseAsync()`**. Every `async` Swift method gets an `Async` suffix in C# — see [Naming conventions](#naming-conventions).
 
 ## Contents
 
