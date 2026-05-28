@@ -1,7 +1,6 @@
 **[Home](Home)**
 
 ### Apple Frameworks
-- [[AppIntents]] — `SwiftBindings.Apple.AppIntents` v26.2.3
 - [[CryptoKit]] — `SwiftBindings.Apple.CryptoKit` v26.2.3
 - [[FamilyControls]] — `SwiftBindings.Apple.FamilyControls` v26.2.3
 - [[LiveCommunicationKit]] — `SwiftBindings.Apple.LiveCommunicationKit` v26.2.3

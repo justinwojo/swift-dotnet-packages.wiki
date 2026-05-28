@@ -7,7 +7,6 @@ In-depth usage guides for the [SwiftBindings](https://www.nuget.org/profiles/jus
 _Pages are auto-generated from the guide that ships in the repo next to each package; edit the source there, not the wiki._
 
 ### Apple Frameworks
-- [[AppIntents]] — `SwiftBindings.Apple.AppIntents` v26.2.3
 - [[CryptoKit]] — `SwiftBindings.Apple.CryptoKit` v26.2.3
 - [[FamilyControls]] — `SwiftBindings.Apple.FamilyControls` v26.2.3
 - [[LiveCommunicationKit]] — `SwiftBindings.Apple.LiveCommunicationKit` v26.2.3
