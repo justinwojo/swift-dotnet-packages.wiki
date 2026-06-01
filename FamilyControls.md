@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.FamilyControls`](https://www.nuget.org/packages/SwiftBindings.Apple.FamilyControls) · **Version** `26.2.3`
+> **Package** [`SwiftBindings.Apple.FamilyControls`](https://www.nuget.org/packages/SwiftBindings.Apple.FamilyControls) · **Version** `26.2.5`
 > _Auto-published from [`apple-frameworks/FamilyControls/FAMILYCONTROLS-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/FamilyControls/FAMILYCONTROLS-GUIDE.md)._
 
 ---
@@ -192,9 +192,24 @@ string? text = FamilyControlsError.Restricted.GetErrorDescription();   // may be
 
 ## The picker (SwiftUI)
 
-Apple's `FamilyActivityPicker` — the system UI a user taps through to choose apps/categories — is a **SwiftUI `View`**. SwiftUI views are not bound as ordinary callable C# types; the generator emits a SwiftUI bridge instead (`FamilyControls.SwiftUIBridge`). What the bindings expose for embedding in a hosted SwiftUI surface are the session bridge types `FamilyActivityTitleViewSession` and `FamilyActivityIconViewSession` (each with a `Create(Action? onAppear, Action? onDisappear)` factory and `Dispose()`), used to render the title/icon for a selected activity.
+Apple's `FamilyActivityPicker` — the system UI a user taps through to choose apps/categories — is a **SwiftUI `View`**. SwiftUI views are not bound as ordinary callable C# types; the generator emits a SwiftUI bridge instead (`FamilyControls.SwiftUIBridge`) that hosts the view in a `UIHostingController` reachable from C#. The bindings expose `FamilyActivityPickerSession` with a `Create(...)` factory and `Dispose()`. The session takes a `FamilyActivitySelection`, surfaces its `ViewController` for presentation, and exposes `ReadSelection()` to round-trip the user's choice back through the bridge.
 
-> **Limitation:** there is no direct C# call that pops the picker and hands you back a `FamilyActivitySelection`. Presenting the picker requires the SwiftUI hosting path. From plain C# you can still construct, read, persist, compare, and apply a `FamilyActivitySelection` you obtained elsewhere — you just can't drive the picker UI imperatively.
+`FamilyActivityTitleView` and `FamilyActivityIconView` are also SwiftUI `View` types; bridge sessions for them are not generated in this release — use the native SwiftUI API directly if you need them.
+
+```csharp
+using var selection = new FamilyActivitySelection(includeEntireCategory: true);
+// onAppear / onDisappear callbacks are optional lifecycle hooks
+using var session = FamilyActivityPickerSession.Create(selection,
+    onAppear: () => Console.WriteLine("picker appeared"),
+    onDisappear: () => Console.WriteLine("picker dismissed"));
+var viewController = session.ViewController;          // UIViewController? — present from your host
+// ...after the user dismisses the picker:
+var updated = session.ReadSelection();
+// You can also push a new selection into an already-displayed picker:
+// session.UpdateSelection(newSelection);
+```
+
+The native `FamilyControlsBridge` library that backs these P/Invokes is built and bundled as a separate xcframework inside the package — no host-side wiring required.
 
 ## Memory & threading
 

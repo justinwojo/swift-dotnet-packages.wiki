@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.Translation`](https://www.nuget.org/packages/SwiftBindings.Apple.Translation) · **Version** `26.2.3`
+> **Package** [`SwiftBindings.Apple.Translation`](https://www.nuget.org/packages/SwiftBindings.Apple.Translation) · **Version** `26.2.5`
 > _Auto-published from [`apple-frameworks/Translation/TRANSLATION-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/Translation/TRANSLATION-GUIDE.md)._
 
 ---

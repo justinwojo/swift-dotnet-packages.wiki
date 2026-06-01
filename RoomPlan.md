@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.RoomPlan`](https://www.nuget.org/packages/SwiftBindings.Apple.RoomPlan) · **Version** `26.2.3`
+> **Package** [`SwiftBindings.Apple.RoomPlan`](https://www.nuget.org/packages/SwiftBindings.Apple.RoomPlan) · **Version** `26.2.5`
 > _Auto-published from [`apple-frameworks/RoomPlan/ROOMPLAN-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/RoomPlan/ROOMPLAN-GUIDE.md)._
 
 ---

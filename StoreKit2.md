@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.StoreKit2`](https://www.nuget.org/packages/SwiftBindings.Apple.StoreKit2) · **Version** `26.2.3`
+> **Package** [`SwiftBindings.Apple.StoreKit2`](https://www.nuget.org/packages/SwiftBindings.Apple.StoreKit2) · **Version** `26.2.5`
 > _Auto-published from [`apple-frameworks/StoreKit2/STOREKIT2-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/StoreKit2/STOREKIT2-GUIDE.md)._
 
 ---
