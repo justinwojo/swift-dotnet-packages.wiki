@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.CryptoKit`](https://www.nuget.org/packages/SwiftBindings.Apple.CryptoKit) · **Version** `26.2.5`
+> **Package** [`SwiftBindings.Apple.CryptoKit`](https://www.nuget.org/packages/SwiftBindings.Apple.CryptoKit) · **Version** `26.2.6`
 > _Auto-published from [`apple-frameworks/CryptoKit/CRYPTOKIT-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/CryptoKit/CRYPTOKIT-GUIDE.md)._
 
 ---

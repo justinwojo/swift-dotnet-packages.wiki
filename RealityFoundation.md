@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.RealityFoundation`](https://www.nuget.org/packages/SwiftBindings.Apple.RealityFoundation) · **Version** `26.2.5`
+> **Package** [`SwiftBindings.Apple.RealityFoundation`](https://www.nuget.org/packages/SwiftBindings.Apple.RealityFoundation) · **Version** `26.2.6`
 > _Auto-published from [`apple-frameworks/RealityFoundation/REALITYFOUNDATION-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/RealityFoundation/REALITYFOUNDATION-GUIDE.md)._
 
 ---
