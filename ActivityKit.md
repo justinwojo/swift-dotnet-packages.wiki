@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.ActivityKit`](https://www.nuget.org/packages/SwiftBindings.Apple.ActivityKit) · **Version** `26.2.6`
+> **Package** [`SwiftBindings.Apple.ActivityKit`](https://www.nuget.org/packages/SwiftBindings.Apple.ActivityKit) · **Version** `26.2.7`
 > _Auto-published from [`apple-frameworks/ActivityKit/ACTIVITYKIT-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/ActivityKit/ACTIVITYKIT-GUIDE.md)._
 
 ---

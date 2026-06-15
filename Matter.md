@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.Matter`](https://www.nuget.org/packages/SwiftBindings.Apple.Matter) · **Version** `26.2.6`
+> **Package** [`SwiftBindings.Apple.Matter`](https://www.nuget.org/packages/SwiftBindings.Apple.Matter) · **Version** `26.2.7`
 > _Auto-published from [`apple-frameworks/Matter/MATTER-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/Matter/MATTER-GUIDE.md)._
 
 ---

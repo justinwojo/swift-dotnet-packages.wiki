@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.FamilyControls`](https://www.nuget.org/packages/SwiftBindings.Apple.FamilyControls) · **Version** `26.2.6`
+> **Package** [`SwiftBindings.Apple.FamilyControls`](https://www.nuget.org/packages/SwiftBindings.Apple.FamilyControls) · **Version** `26.2.7`
 > _Auto-published from [`apple-frameworks/FamilyControls/FAMILYCONTROLS-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/FamilyControls/FAMILYCONTROLS-GUIDE.md)._
 
 ---
