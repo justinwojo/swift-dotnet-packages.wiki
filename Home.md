@@ -24,3 +24,14 @@ _Pages are auto-generated from the guide that ships in the repo next to each pac
 - [[WeatherKit]] — `SwiftBindings.Apple.WeatherKit` v26.2.9
 - [[WorkoutKit]] — `SwiftBindings.Apple.WorkoutKit` v26.2.9
 
+### Libraries
+- [[BlinkID]] — `SwiftBindings.BlinkID` upstream 7.8.0
+- [[BlinkIDUX]] — `SwiftBindings.BlinkIDUX` upstream 7.8.0
+- [[Facebook]] — `SwiftBindings.Facebook.*` upstream 18.1.0
+- [[Kingfisher]] — `SwiftBindings.Kingfisher` upstream 8.11.0
+- [[Lottie]] — `SwiftBindings.Lottie` upstream 4.6.1
+- [[MapLibre]] — `SwiftBindings.MapLibre` upstream 6.28.0
+- [[Mappedin]] — `SwiftBindings.Mappedin` upstream 6.7.0
+- [[Nuke]] — `SwiftBindings.Nuke` upstream 13.0.6
+- [[Stripe]] — `SwiftBindings.Stripe.*` upstream 26.4.1
+
