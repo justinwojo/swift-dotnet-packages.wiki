@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Nuke`](https://www.nuget.org/packages/SwiftBindings.Nuke) · **Upstream** `13.0.6`
+> **Package** [`SwiftBindings.Nuke`](https://www.nuget.org/packages/SwiftBindings.Nuke) · **Upstream** `13.2.0`
 > _Auto-published from [`libraries/Nuke/NUKE-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/libraries/Nuke/NUKE-GUIDE.md)._
 
 ---

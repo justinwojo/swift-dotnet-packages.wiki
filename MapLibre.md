@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.MapLibre`](https://www.nuget.org/packages/SwiftBindings.MapLibre) · **Upstream** `6.28.0`
+> **Package** [`SwiftBindings.MapLibre`](https://www.nuget.org/packages/SwiftBindings.MapLibre) · **Upstream** `6.29.0`
 > _Auto-published from [`libraries/MapLibre/MAPLIBRE-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/libraries/MapLibre/MAPLIBRE-GUIDE.md)._
 
 ---

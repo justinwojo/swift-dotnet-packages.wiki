@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Kingfisher`](https://www.nuget.org/packages/SwiftBindings.Kingfisher) · **Upstream** `8.11.0`
+> **Package** [`SwiftBindings.Kingfisher`](https://www.nuget.org/packages/SwiftBindings.Kingfisher) · **Upstream** `8.12.0`
 > _Auto-published from [`libraries/Kingfisher/KINGFISHER-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/libraries/Kingfisher/KINGFISHER-GUIDE.md)._
 
 ---

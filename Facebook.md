@@ -1,4 +1,4 @@
-> **Packages** (5) · **Upstream** `18.1.0`
+> **Packages** (5) · **Upstream** `18.1.1`
 > — [`SwiftBindings.Facebook.AEM`](https://www.nuget.org/packages/SwiftBindings.Facebook.AEM), [`SwiftBindings.Facebook.Core`](https://www.nuget.org/packages/SwiftBindings.Facebook.Core), [`SwiftBindings.Facebook.CoreBasics`](https://www.nuget.org/packages/SwiftBindings.Facebook.CoreBasics), [`SwiftBindings.Facebook.Login`](https://www.nuget.org/packages/SwiftBindings.Facebook.Login), [`SwiftBindings.Facebook.Share`](https://www.nuget.org/packages/SwiftBindings.Facebook.Share)
 > _Auto-published from [`libraries/Facebook/FACEBOOK-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/libraries/Facebook/FACEBOOK-GUIDE.md)._
 

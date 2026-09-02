@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.MusicKit`](https://www.nuget.org/packages/SwiftBindings.Apple.MusicKit) · **Version** `26.2.9`
+> **Package** [`SwiftBindings.Apple.MusicKit`](https://www.nuget.org/packages/SwiftBindings.Apple.MusicKit) · **Version** `26.2.12`
 > _Auto-published from [`apple-frameworks/MusicKit/MUSICKIT-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/MusicKit/MUSICKIT-GUIDE.md)._
 
 ---

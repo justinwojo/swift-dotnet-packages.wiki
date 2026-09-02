@@ -1,31 +1,32 @@
 **[Home](Home)**
 
 ### Apple Frameworks
-- [[ActivityKit]] — `SwiftBindings.Apple.ActivityKit` v26.2.9
-- [[CryptoKit]] — `SwiftBindings.Apple.CryptoKit` v26.2.9
-- [[FamilyControls]] — `SwiftBindings.Apple.FamilyControls` v26.2.9
-- [[LiveCommunicationKit]] — `SwiftBindings.Apple.LiveCommunicationKit` v26.2.9
-- [[Matter]] — `SwiftBindings.Apple.Matter` v26.2.9
-- [[MatterSupport]] — `SwiftBindings.Apple.MatterSupport` v26.2.9
-- [[MusicKit]] — `SwiftBindings.Apple.MusicKit` v26.2.9
-- [[ProximityReader]] — `SwiftBindings.Apple.ProximityReader` v26.2.9
-- [[RealityFoundation]] — `SwiftBindings.Apple.RealityFoundation` v26.2.9
-- [[RealityKit]] — `SwiftBindings.Apple.RealityKit` v26.2.9
-- [[RoomPlan]] — `SwiftBindings.Apple.RoomPlan` v26.2.9
-- [[StoreKit2]] — `SwiftBindings.Apple.StoreKit2` v26.2.9
-- [[TipKit]] — `SwiftBindings.Apple.TipKit` v26.2.9
-- [[Translation]] — `SwiftBindings.Apple.Translation` v26.2.9
-- [[WeatherKit]] — `SwiftBindings.Apple.WeatherKit` v26.2.9
-- [[WorkoutKit]] — `SwiftBindings.Apple.WorkoutKit` v26.2.9
+- [[ActivityKit]] — `SwiftBindings.Apple.ActivityKit` v26.2.12
+- [[CryptoKit]] — `SwiftBindings.Apple.CryptoKit` v26.2.12
+- [[FamilyControls]] — `SwiftBindings.Apple.FamilyControls` v26.2.12
+- [[LiveCommunicationKit]] — `SwiftBindings.Apple.LiveCommunicationKit` v26.2.12
+- [[Matter]] — `SwiftBindings.Apple.Matter` v26.2.12
+- [[MatterSupport]] — `SwiftBindings.Apple.MatterSupport` v26.2.12
+- [[MusicKit]] — `SwiftBindings.Apple.MusicKit` v26.2.12
+- [[ProximityReader]] — `SwiftBindings.Apple.ProximityReader` v26.2.12
+- [[RealityFoundation]] — `SwiftBindings.Apple.RealityFoundation` v26.2.12
+- [[RealityKit]] — `SwiftBindings.Apple.RealityKit` v26.2.12
+- [[RoomPlan]] — `SwiftBindings.Apple.RoomPlan` v26.2.12
+- [[StoreKit2]] — `SwiftBindings.Apple.StoreKit2` v26.2.12
+- [[TipKit]] — `SwiftBindings.Apple.TipKit` v26.2.12
+- [[Translation]] — `SwiftBindings.Apple.Translation` v26.2.12
+- [[VisionKit]] — `SwiftBindings.Apple.VisionKit` v26.2.12
+- [[WeatherKit]] — `SwiftBindings.Apple.WeatherKit` v26.2.12
+- [[WorkoutKit]] — `SwiftBindings.Apple.WorkoutKit` v26.2.12
 
 ### Libraries
 - [[BlinkID]] — `SwiftBindings.BlinkID` upstream 7.8.0
 - [[BlinkIDUX]] — `SwiftBindings.BlinkIDUX` upstream 7.8.0
-- [[Facebook]] — `SwiftBindings.Facebook.*` upstream 18.1.0
-- [[Kingfisher]] — `SwiftBindings.Kingfisher` upstream 8.11.0
+- [[Facebook]] — `SwiftBindings.Facebook.*` upstream 18.1.1
+- [[Kingfisher]] — `SwiftBindings.Kingfisher` upstream 8.12.0
 - [[Lottie]] — `SwiftBindings.Lottie` upstream 4.6.1
-- [[MapLibre]] — `SwiftBindings.MapLibre` upstream 6.28.0
-- [[Mappedin]] — `SwiftBindings.Mappedin` upstream 6.7.0
-- [[Nuke]] — `SwiftBindings.Nuke` upstream 13.0.6
-- [[Stripe]] — `SwiftBindings.Stripe.*` upstream 26.4.1
+- [[MapLibre]] — `SwiftBindings.MapLibre` upstream 6.29.0
+- [[Mappedin]] — `SwiftBindings.Mappedin` upstream 6.8.0
+- [[Nuke]] — `SwiftBindings.Nuke` upstream 13.2.0
+- [[Stripe]] — `SwiftBindings.Stripe.*` upstream 26.9.0
 

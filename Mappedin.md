@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Mappedin`](https://www.nuget.org/packages/SwiftBindings.Mappedin) · **Upstream** `6.7.0`
+> **Package** [`SwiftBindings.Mappedin`](https://www.nuget.org/packages/SwiftBindings.Mappedin) · **Upstream** `6.8.0`
 > _Auto-published from [`libraries/Mappedin/MAPPEDIN-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/libraries/Mappedin/MAPPEDIN-GUIDE.md)._
 
 ---

@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.ProximityReader`](https://www.nuget.org/packages/SwiftBindings.Apple.ProximityReader) · **Version** `26.2.9`
+> **Package** [`SwiftBindings.Apple.ProximityReader`](https://www.nuget.org/packages/SwiftBindings.Apple.ProximityReader) · **Version** `26.2.12`
 > _Auto-published from [`apple-frameworks/ProximityReader/PROXIMITYREADER-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/ProximityReader/PROXIMITYREADER-GUIDE.md)._
 
 ---
