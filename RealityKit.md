@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.RealityKit`](https://www.nuget.org/packages/SwiftBindings.Apple.RealityKit) · **Version** `26.2.12`
+> **Package** [`SwiftBindings.Apple.RealityKit`](https://www.nuget.org/packages/SwiftBindings.Apple.RealityKit) · **Version** `26.2.14`
 > _Auto-published from [`apple-frameworks/RealityKit/REALITYKIT-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/RealityKit/REALITYKIT-GUIDE.md)._
 
 ---
