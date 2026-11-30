@@ -1,11 +1,11 @@
-> **Package** [`SwiftBindings.Apple.StoreKit2`](https://www.nuget.org/packages/SwiftBindings.Apple.StoreKit2) · **Version** `26.2.14`
+> **Package** [`SwiftBindings.Apple.StoreKit2`](https://www.nuget.org/packages/SwiftBindings.Apple.StoreKit2) · **Version** `27.2.0`
 > _Auto-published from [`apple-frameworks/StoreKit2/STOREKIT2-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/StoreKit2/STOREKIT2-GUIDE.md)._
 
 ---
 
 # StoreKit 2 for .NET — Usage Guide
 
-`SwiftBindings.Apple.StoreKit2` exposes Apple's [StoreKit 2](https://developer.apple.com/documentation/storekit) In-App Purchase API to C# through .NET 10's native Swift interop. The API mirrors Swift's StoreKit closely; this guide maps the Swift workflow to the generated C# surface and walks the full purchase lifecycle end to end.
+`SwiftBindings.Apple.StoreKit2` exposes Apple's [StoreKit 2](https://developer.apple.com/documentation/storekit) In-App Purchase API to C# through .NET's native Swift interop. The API mirrors Swift's StoreKit closely; this guide maps the Swift workflow to the generated C# surface and walks the full purchase lifecycle end to end.
 
 ## Contents
 
@@ -32,8 +32,8 @@
 
 ## Requirements & install
 
-- .NET 10.0+
-- **Target framework: `net10.0-ios26.2` (or `-macos26.2` / `-maccatalyst26.2` / `-tvos26.2`) or higher.** The package is compiled against the iOS 26.2 SDK supplement, so your app's `<TargetFramework>` platform version must be **≥ 26.2** to restore it — an explicit lower TPV (e.g. `net10.0-ios18.0`) or a bare `net10.0-ios` whose installed workload defaults below 26.2 fails restore with `NU1202`. This is the compile-SDK pin, **not** your app's deployment minimum.
+- .NET 10 with Xcode 26 or 27, or .NET 11 with Xcode 27.2. Install the .NET workload released for your Xcode version (see [Choosing .NET and Xcode](https://github.com/justinwojo/swift-dotnet-bindings/wiki/Choosing-a-Toolchain)).
+- **Target framework:** Use versionless `net10.0-ios` or `net11.0-ios` (or the matching `-macos`, `-maccatalyst`, or `-tvos` TFM). The package includes a build for each supported .NET and Xcode pairing, and NuGet restores the one matching your toolchain. Pinning an older platform version (for example, `net10.0-ios18.0`) fails restore with `NU1202`. The target framework sets the .NET platform version you compile against, not your app's deployment minimum.
 - **Deployment minimum is separate** — set your app's real minimum OS with `<SupportedOSPlatformVersion>` (independent of the TFM above). Individual APIs that need a newer OS at runtime are gated by generated `[SupportedOSPlatform]` attributes; the C# compiler flags a call that isn't valid for your target.
 - macOS host for development
 - Products configured in App Store Connect for live flows (Sandbox/Production), or a `.storekit` file for local testing **launched from Xcode** — see [Testing](#testing-storekit-sandbox-and-production) for what each path supports

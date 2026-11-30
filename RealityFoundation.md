@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.RealityFoundation`](https://www.nuget.org/packages/SwiftBindings.Apple.RealityFoundation) · **Version** `26.2.14`
+> **Package** [`SwiftBindings.Apple.RealityFoundation`](https://www.nuget.org/packages/SwiftBindings.Apple.RealityFoundation) · **Version** `27.2.0`
 > _Auto-published from [`apple-frameworks/RealityFoundation/REALITYFOUNDATION-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/RealityFoundation/REALITYFOUNDATION-GUIDE.md)._
 
 ---
@@ -7,7 +7,7 @@
 
 `SwiftBindings.Apple.RealityFoundation` exposes Apple's
 [RealityFoundation](https://developer.apple.com/documentation/realityfoundation)
-framework to C# through .NET 10's native Swift interop. RealityFoundation is the
+framework to C# through .NET's native Swift interop. RealityFoundation is the
 entity-component-scene (ECS) foundation that RealityKit re-exports: `Entity`,
 `Component`, `Scene`, `Transform`, `ModelEntity`, `MeshResource`, materials, and
 animation all live here. This is an **orientation guide** — RealityFoundation has
@@ -33,8 +33,8 @@ you clearly away from the ones that don't.
 
 ## Requirements & install
 
-- .NET 10.0+
-- **Target framework: `net10.0-ios26.2` or higher.** The package is compiled against the iOS 26.2 SDK supplement, so your app's `<TargetFramework>` platform version must be **≥ 26.2** to restore it — an explicit lower TPV (e.g. `net10.0-ios18.0`) or a bare `net10.0-ios` whose installed workload defaults below 26.2 fails restore with `NU1202`. This is the compile-SDK pin, **not** your app's deployment minimum.
+- .NET 10 with Xcode 26 or 27, or .NET 11 with Xcode 27.2. Install the .NET workload released for your Xcode version (see [Choosing .NET and Xcode](https://github.com/justinwojo/swift-dotnet-bindings/wiki/Choosing-a-Toolchain)).
+- **Target framework:** Use versionless `net10.0-ios` or `net11.0-ios`. The package includes a build for each supported .NET and Xcode pairing, and NuGet restores the one matching your toolchain. Pinning an older platform version (for example, `net10.0-ios18.0`) fails restore with `NU1202`. The target framework sets the .NET platform version you compile against, not your app's deployment minimum.
 - **Deployment minimum is separate** — set your app's real minimum OS with `<SupportedOSPlatformVersion>` (independent of the TFM above). Individual APIs that need a newer OS at runtime are gated by generated `[SupportedOSPlatform]` attributes; the C# compiler flags a call that isn't valid for your target.
 - macOS host for development
 

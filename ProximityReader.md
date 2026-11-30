@@ -1,11 +1,11 @@
-> **Package** [`SwiftBindings.Apple.ProximityReader`](https://www.nuget.org/packages/SwiftBindings.Apple.ProximityReader) · **Version** `26.2.14`
+> **Package** [`SwiftBindings.Apple.ProximityReader`](https://www.nuget.org/packages/SwiftBindings.Apple.ProximityReader) · **Version** `27.2.0`
 > _Auto-published from [`apple-frameworks/ProximityReader/PROXIMITYREADER-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/ProximityReader/PROXIMITYREADER-GUIDE.md)._
 
 ---
 
 # ProximityReader for .NET — Usage Guide
 
-`SwiftBindings.Apple.ProximityReader` exposes Apple's [ProximityReader](https://developer.apple.com/documentation/proximityreader) framework — **Tap to Pay on iPhone**, contactless payment-card reads, VAS (Wallet pass / loyalty) reads, and mobile-document (e.g. mobile driver's license) reads — to C# through .NET 10's native Swift interop. These are direct Swift calls, not Objective-C proxy wrappers.
+`SwiftBindings.Apple.ProximityReader` exposes Apple's [ProximityReader](https://developer.apple.com/documentation/proximityreader) framework — **Tap to Pay on iPhone**, contactless payment-card reads, VAS (Wallet pass / loyalty) reads, and mobile-document (e.g. mobile driver's license) reads — to C# through .NET's native Swift interop. These are direct Swift calls, not Objective-C proxy wrappers.
 
 This is an orientation guide: it covers the few entry points you build a flow around and is honest about what requires Apple entitlements and a live device session. Every type, method, and enum case below is verbatim from the generated C#.
 
@@ -25,8 +25,8 @@ This is an orientation guide: it covers the few entry points you build a flow ar
 
 ## Requirements & install
 
-- .NET 10.0+
-- **Target framework: `net10.0-ios26.2` (or `-maccatalyst26.2`) or higher.** The package is compiled against the iOS 26.2 SDK supplement, so your app's `<TargetFramework>` platform version must be **≥ 26.2** to restore it — an explicit lower TPV (e.g. `net10.0-ios18.0`) or a bare `net10.0-ios` whose installed workload defaults below 26.2 fails restore with `NU1202`. This is the compile-SDK pin, **not** your app's deployment minimum.
+- .NET 10 with Xcode 26 or 27, or .NET 11 with Xcode 27.2. Install the .NET workload released for your Xcode version (see [Choosing .NET and Xcode](https://github.com/justinwojo/swift-dotnet-bindings/wiki/Choosing-a-Toolchain)).
+- **Target framework:** Use versionless `net10.0-ios` or `net11.0-ios` (or the matching `-maccatalyst` TFM). The package includes a build for each supported .NET and Xcode pairing, and NuGet restores the one matching your toolchain. Pinning an older platform version (for example, `net10.0-ios18.0`) fails restore with `NU1202`. The target framework sets the .NET platform version you compile against, not your app's deployment minimum.
 - **Deployment minimum is separate** — set your app's real minimum OS with `<SupportedOSPlatformVersion>` (independent of the TFM above). Individual APIs that need a newer OS at runtime are gated by generated `[SupportedOSPlatform]` attributes; the C# compiler flags a call that isn't valid for your target.
 - macOS host for development
 - iPhone XS or later (Tap to Pay is device-only — not available in the simulator)
