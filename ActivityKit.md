@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.ActivityKit`](https://www.nuget.org/packages/SwiftBindings.Apple.ActivityKit) · **Version** `27.2.0`
+> **Package** [`SwiftBindings.Apple.ActivityKit`](https://www.nuget.org/packages/SwiftBindings.Apple.ActivityKit) · **Version** `27.2.1`
 > _Auto-published from [`apple-frameworks/ActivityKit/ACTIVITYKIT-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/ActivityKit/ACTIVITYKIT-GUIDE.md)._
 
 ---
@@ -87,7 +87,7 @@ activity.End(JsonSerializer.Serialize(new DeliveryState("Delivered"), jsonOption
 
 That's the whole loop. `Request` returns a handle; `Update`/`End` are methods on it. **This C# won't render anything on its own** — you must still do the two standard setup steps below (the `NSSupportsLiveActivities` Info.plist key and the SwiftUI widget), exactly as a pure-Swift Live Activity requires.
 
-> **Publishing to a physical device?** Device builds use NativeAOT, where reflection-based `JsonSerializer.Serialize` reports `IL2026`/`IL3050` trim/AOT warnings (it still runs — simple payloads serialize fine — but the publish is noisy). For a warning-free publish, generate the serializer at compile time with a [source-generated context](https://learn.microsoft.com/dotnet/standard/serialization/system-text-json/source-generation): declare the context once — alongside your payload records or in any shared source file — and pass the generated per-type `JsonTypeInfo` in place of `jsonOptions`.
+> **NativeAOT:** Reflection-based `JsonSerializer.Serialize` reports `IL2026`/`IL3050` trim and AOT warnings. For a warning-free publish, generate the serializer at compile time with a [source-generated context](https://learn.microsoft.com/dotnet/standard/serialization/system-text-json/source-generation). Declare the context once alongside your payload records or in any shared source file, and pass the generated per-type `JsonTypeInfo` in place of `jsonOptions`.
 >
 > ```csharp
 > [JsonSourceGenerationOptions(
