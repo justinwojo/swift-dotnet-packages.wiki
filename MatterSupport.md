@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.MatterSupport`](https://www.nuget.org/packages/SwiftBindings.Apple.MatterSupport) · **Version** `27.2.1`
+> **Package** [`SwiftBindings.Apple.MatterSupport`](https://www.nuget.org/packages/SwiftBindings.Apple.MatterSupport) · **Version** `27.2.2`
 > _Auto-published from [`apple-frameworks/MatterSupport/MATTERSUPPORT-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/MatterSupport/MATTERSUPPORT-GUIDE.md)._
 
 ---

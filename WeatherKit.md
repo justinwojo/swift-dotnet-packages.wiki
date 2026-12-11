@@ -1,4 +1,4 @@
-> **Package** [`SwiftBindings.Apple.WeatherKit`](https://www.nuget.org/packages/SwiftBindings.Apple.WeatherKit) · **Version** `27.2.1`
+> **Package** [`SwiftBindings.Apple.WeatherKit`](https://www.nuget.org/packages/SwiftBindings.Apple.WeatherKit) · **Version** `27.2.2`
 > _Auto-published from [`apple-frameworks/WeatherKit/WEATHERKIT-GUIDE.md`](https://github.com/justinwojo/swift-dotnet-packages/blob/main/apple-frameworks/WeatherKit/WEATHERKIT-GUIDE.md)._
 
 ---
